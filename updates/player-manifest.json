@@ -1,9 +1,9 @@
 {
-  "build_id": "1798653179927521400",
+  "build_id": "1798653330053560600",
   "message": "Доступно обновление CrystalDash.",
-  "tag": "player-1798653179927521400",
-  "url": "https://github.com/vikaprihodko2005-debug/CrystalDashUpdates/releases/download/player-1798653179927521400/CrystalDashPlayer.exe",
-  "sha256": "ceeae2dfbeddbcb7decb4bea37c59822b55b43a4f35ec471cda5f7168d4ed58b",
-  "size": 57516611,
-  "published_at": "2026-12-30T16:48:27Z"
+  "tag": "player-1798653330053560600",
+  "url": "https://github.com/vikaprihodko2005-debug/CrystalDashUpdates/releases/download/player-1798653330053560600/CrystalDashPlayer.exe",
+  "sha256": "16ee9b8d792fc9f3f3958a3e3a02a8865af5eb013fba31a644be87525f25f26f",
+  "size": 57517743,
+  "published_at": "2026-12-30T17:53:44Z"
 }
