@@ -1,13 +1,13 @@
 {
-  "update_id": "1798649293295962000",
-  "message": "дадабывдаывдал",
+  "update_id": "1798657540933844800",
+  "message": "Доступно обновление модов, ресурспаков и шейдеров.",
   "mandatory": true,
   "files": [
     {
-      "path": "mods/BiomesOPlenty-forge-26.2-26.1.2.0.40.jar",
-      "sha256": "7f13b0f13003e2200105e79c7b009f274e8a23480ff5ac5739c2d1db02da1c2d",
-      "size": 22944778,
-      "url": "https://raw.githubusercontent.com/vikaprihodko2005-debug/CrystalDashUpdates/main/updates/files/mods/BiomesOPlenty-forge-26.2-26.1.2.0.40.jar"
+      "path": "mods/SereneSeasons-fabric-26.2-26.1.2.0.6.jar",
+      "sha256": "17106a030b6154f88c61b9338df0e92c7d176ed4e344bdac3c463bfbc80a7dff",
+      "size": 412279,
+      "url": "https://raw.githubusercontent.com/vikaprihodko2005-debug/CrystalDashUpdates/main/updates/files/mods/SereneSeasons-fabric-26.2-26.1.2.0.6.jar"
     }
   ]
 }
