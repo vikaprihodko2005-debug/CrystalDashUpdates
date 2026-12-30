@@ -1,13 +1,6 @@
 {
-  "update_id": "1798657608995995700",
+  "update_id": "1798658528826286500",
   "message": "Доступно обновление модов, ресурспаков и шейдеров.",
   "mandatory": true,
-  "files": [
-    {
-      "path": "mods/SereneSeasons-fabric-26.2-26.1.2.0.6.jar",
-      "sha256": "17106a030b6154f88c61b9338df0e92c7d176ed4e344bdac3c463bfbc80a7dff",
-      "size": 412279,
-      "url": "https://raw.githubusercontent.com/vikaprihodko2005-debug/CrystalDashUpdates/main/updates/files/mods/SereneSeasons-fabric-26.2-26.1.2.0.6.jar"
-    }
-  ]
+  "files": []
 }
