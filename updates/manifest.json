@@ -1,8 +1,14 @@
 {
-  "update_id": "1798662483637729300",
-  "message": "абобко",
+  "update_id": "1798663616734523400",
+  "message": "lklkfd",
   "mandatory": true,
   "files": [
+    {
+      "path": "mods/BiomesOPlenty-forge-26.2-26.1.2.0.40.jar",
+      "sha256": "7f13b0f13003e2200105e79c7b009f274e8a23480ff5ac5739c2d1db02da1c2d",
+      "size": 22944778,
+      "url": "https://raw.githubusercontent.com/vikaprihodko2005-debug/CrystalDashUpdates/main/updates/files/mods/BiomesOPlenty-forge-26.2-26.1.2.0.40.jar"
+    },
     {
       "path": "mods/tysc-2.2.2+1.20.1.jar",
       "sha256": "ef6ed1be83fdb38d7bf55ddaa720ec2c11792eb16b29201a65e07973829331ec",
