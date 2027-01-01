@@ -1,19 +1,25 @@
 {
-  "update_id": "1798663616734523400",
-  "message": "lklkfd",
+  "update_id": "1798817730363225000",
+  "message": "Доступно обновление модов, ресурспаков и шейдеров.",
   "mandatory": true,
   "files": [
     {
-      "path": "mods/BiomesOPlenty-forge-26.2-26.1.2.0.40.jar",
-      "sha256": "7f13b0f13003e2200105e79c7b009f274e8a23480ff5ac5739c2d1db02da1c2d",
-      "size": 22944778,
-      "url": "https://raw.githubusercontent.com/vikaprihodko2005-debug/CrystalDashUpdates/main/updates/files/mods/BiomesOPlenty-forge-26.2-26.1.2.0.40.jar"
+      "path": "mods/fabric-api-0.170.1+26.4.1.jar",
+      "sha256": "f12968c58ba86ada3840f3cab59db7e695974498b7aa85f7b8c759201a1f977b",
+      "size": 1846734,
+      "url": "https://raw.githubusercontent.com/vikaprihodko2005-debug/CrystalDashUpdates/main/updates/files/mods/fabric-api-0.170.1%2B26.4.1.jar"
     },
     {
-      "path": "mods/tysc-2.2.2+1.20.1.jar",
-      "sha256": "ef6ed1be83fdb38d7bf55ddaa720ec2c11792eb16b29201a65e07973829331ec",
-      "size": 1387669,
-      "url": "https://raw.githubusercontent.com/vikaprihodko2005-debug/CrystalDashUpdates/main/updates/files/mods/tysc-2.2.2%2B1.20.1.jar"
+      "path": "mods/sodium-fabric-0.9.4+mc26.4.jar",
+      "sha256": "bc0ba7ee823b83b141064d7cc6a6c4ad1c364675ca9004d0bfa39dcb3e1004ce",
+      "size": 2228088,
+      "url": "https://raw.githubusercontent.com/vikaprihodko2005-debug/CrystalDashUpdates/main/updates/files/mods/sodium-fabric-0.9.4%2Bmc26.4.jar"
+    },
+    {
+      "path": "resourcepacks/CrystalDash-update-test.txt",
+      "sha256": "00962b9875fe25e56e98572184441770dfc2081fe0d4883b28fefc54ca0a4140",
+      "size": 124,
+      "url": "https://raw.githubusercontent.com/vikaprihodko2005-debug/CrystalDashUpdates/main/updates/files/resourcepacks/CrystalDash-update-test.txt"
     }
   ]
 }
