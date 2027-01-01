@@ -1,0 +1,3 @@
+﻿CrystalDash update test
+Created: 2027-01-01T18:20:28.6869330+04:00
+This text file proves content updates are delivered.
